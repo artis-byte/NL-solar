@@ -906,14 +906,6 @@
         "name": "Drenthe",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 13.0,
-            "wind_speed_mean": 3.265,
-            "wind_direction_mean": 143.6,
-            "estimated_output_mw": null,
-            "stations_count": 2
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 19.5,
             "wind_speed_mean": 3.41,
@@ -1000,13 +992,21 @@
             "wind_direction_mean": 156.54999999999998,
             "estimated_output_mw": null,
             "stations_count": 2
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 61.5,
+            "wind_speed_mean": 4.1,
+            "wind_direction_mean": 157.4,
+            "estimated_output_mw": null,
+            "stations_count": 2
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 44.0,
-          "wind_speed_mean": 4.109999999999999,
-          "wind_direction_mean": 156.54999999999998,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 61.5,
+          "wind_speed_mean": 4.1,
+          "wind_direction_mean": 157.4,
           "estimated_output_mw": null,
           "stations_count": 2
         },
@@ -1486,14 +1486,6 @@
         "name": "Flevoland",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 8.5,
-            "wind_speed_mean": 5.359999999999999,
-            "wind_direction_mean": 162.93818375644219,
-            "estimated_output_mw": null,
-            "stations_count": 3
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 10.5,
             "wind_speed_mean": 5.45,
@@ -1580,13 +1572,21 @@
             "wind_direction_mean": 171.26444393809817,
             "estimated_output_mw": null,
             "stations_count": 3
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 66.5,
+            "wind_speed_mean": 6.1000000000000005,
+            "wind_direction_mean": 172.1641321807396,
+            "estimated_output_mw": null,
+            "stations_count": 3
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 52.5,
-          "wind_speed_mean": 6.46,
-          "wind_direction_mean": 171.26444393809817,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 66.5,
+          "wind_speed_mean": 6.1000000000000005,
+          "wind_direction_mean": 172.1641321807396,
           "estimated_output_mw": null,
           "stations_count": 3
         },
@@ -2274,14 +2274,6 @@
         "name": "Friesland (Frysl\u00e2n)",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 2.6666666666666665,
-            "wind_speed_mean": 6.865,
-            "wind_direction_mean": 149.67462172476144,
-            "estimated_output_mw": null,
-            "stations_count": 4
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 4.333333333333333,
             "wind_speed_mean": 6.8525,
@@ -2368,13 +2360,21 @@
             "wind_direction_mean": 159.4502898587686,
             "estimated_output_mw": null,
             "stations_count": 4
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 59.0,
+            "wind_speed_mean": 6.8775,
+            "wind_direction_mean": 162.22464025235064,
+            "estimated_output_mw": null,
+            "stations_count": 4
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 59.666666666666664,
-          "wind_speed_mean": 6.734999999999999,
-          "wind_direction_mean": 159.4502898587686,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 59.0,
+          "wind_speed_mean": 6.8775,
+          "wind_direction_mean": 162.22464025235064,
           "estimated_output_mw": null,
           "stations_count": 4
         },
@@ -4806,14 +4806,6 @@
         "name": "Gelderland",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 7.666666666666667,
-            "wind_speed_mean": 3.936666666666667,
-            "wind_direction_mean": 149.46836035673934,
-            "estimated_output_mw": null,
-            "stations_count": 3
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 11.666666666666666,
             "wind_speed_mean": 4.183333333333334,
@@ -4895,20 +4887,28 @@
           },
           {
             "observation_time": "2026-12-18T10:00:00Z",
-            "qg_mean": 36.5,
-            "wind_speed_mean": 4.83,
-            "wind_direction_mean": 161.35000000000002,
+            "qg_mean": 45.333333333333336,
+            "wind_speed_mean": 4.95,
+            "wind_direction_mean": 163.4324402112642,
             "estimated_output_mw": null,
-            "stations_count": 2
+            "stations_count": 3
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 64.33333333333333,
+            "wind_speed_mean": 5.493333333333333,
+            "wind_direction_mean": 162.7655837075705,
+            "estimated_output_mw": null,
+            "stations_count": 3
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 36.5,
-          "wind_speed_mean": 4.83,
-          "wind_direction_mean": 161.35000000000002,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 64.33333333333333,
+          "wind_speed_mean": 5.493333333333333,
+          "wind_direction_mean": 162.7655837075705,
           "estimated_output_mw": null,
-          "stations_count": 2
+          "stations_count": 3
         },
         "max_history": 12
       }
@@ -5618,14 +5618,6 @@
         "name": "Groningen",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 6.5,
-            "wind_speed_mean": 5.13,
-            "wind_direction_mean": 136.4,
-            "estimated_output_mw": null,
-            "stations_count": 2
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 9.5,
             "wind_speed_mean": 5.1850000000000005,
@@ -5712,13 +5704,21 @@
             "wind_direction_mean": 151.75,
             "estimated_output_mw": null,
             "stations_count": 2
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 51.5,
+            "wind_speed_mean": 5.49,
+            "wind_direction_mean": 157.50000000000003,
+            "estimated_output_mw": null,
+            "stations_count": 2
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 59.0,
-          "wind_speed_mean": 5.175000000000001,
-          "wind_direction_mean": 151.75,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 51.5,
+          "wind_speed_mean": 5.49,
+          "wind_direction_mean": 157.50000000000003,
           "estimated_output_mw": null,
           "stations_count": 2
         },
@@ -7606,14 +7606,6 @@
         "name": "Limburg",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 3.3333333333333335,
-            "wind_speed_mean": 3.6733333333333333,
-            "wind_direction_mean": 156.857705547269,
-            "estimated_output_mw": null,
-            "stations_count": 3
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 4.333333333333333,
             "wind_speed_mean": 3.543333333333333,
@@ -7700,15 +7692,23 @@
             "wind_direction_mean": 165.79798773641997,
             "estimated_output_mw": null,
             "stations_count": 3
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 66.0,
+            "wind_speed_mean": 4.19,
+            "wind_direction_mean": 163.45000000000002,
+            "estimated_output_mw": null,
+            "stations_count": 2
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 34.666666666666664,
-          "wind_speed_mean": 4.916666666666667,
-          "wind_direction_mean": 165.79798773641997,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 66.0,
+          "wind_speed_mean": 4.19,
+          "wind_direction_mean": 163.45000000000002,
           "estimated_output_mw": null,
-          "stations_count": 3
+          "stations_count": 2
         },
         "max_history": 12
       }
@@ -9798,14 +9798,6 @@
         "name": "Noord-Brabant",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 5.0,
-            "wind_speed_mean": 3.5575,
-            "wind_direction_mean": 149.0724996792357,
-            "estimated_output_mw": null,
-            "stations_count": 4
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 6.666666666666667,
             "wind_speed_mean": 3.69,
@@ -9892,13 +9884,21 @@
             "wind_direction_mean": 161.60347975699634,
             "estimated_output_mw": null,
             "stations_count": 4
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 67.0,
+            "wind_speed_mean": 4.555,
+            "wind_direction_mean": 167.12458939541312,
+            "estimated_output_mw": null,
+            "stations_count": 4
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 65.33333333333333,
-          "wind_speed_mean": 4.5725,
-          "wind_direction_mean": 161.60347975699634,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 67.0,
+          "wind_speed_mean": 4.555,
+          "wind_direction_mean": 167.12458939541312,
           "estimated_output_mw": null,
           "stations_count": 4
         },
@@ -10678,14 +10678,6 @@
         "name": "Noord-Holland",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 4.142857142857143,
-            "wind_speed_mean": 6.225555555555555,
-            "wind_direction_mean": 158.4986626639337,
-            "estimated_output_mw": null,
-            "stations_count": 10
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 7.0,
             "wind_speed_mean": 6.194444444444445,
@@ -10772,13 +10764,21 @@
             "wind_direction_mean": 161.1552036827574,
             "estimated_output_mw": null,
             "stations_count": 10
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 78.0,
+            "wind_speed_mean": 6.391111111111111,
+            "wind_direction_mean": 161.74001991907994,
+            "estimated_output_mw": null,
+            "stations_count": 10
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 81.0,
-          "wind_speed_mean": 6.0055555555555555,
-          "wind_direction_mean": 161.1552036827574,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 78.0,
+          "wind_speed_mean": 6.391111111111111,
+          "wind_direction_mean": 161.74001991907994,
           "estimated_output_mw": null,
           "stations_count": 10
         },
@@ -12538,14 +12538,6 @@
         "name": "Overijssel",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 14.0,
-            "wind_speed_mean": 3.15,
-            "wind_direction_mean": 148.55,
-            "estimated_output_mw": null,
-            "stations_count": 2
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 21.0,
             "wind_speed_mean": 3.3099999999999996,
@@ -12632,13 +12624,21 @@
             "wind_direction_mean": 157.15,
             "estimated_output_mw": null,
             "stations_count": 2
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 50.5,
+            "wind_speed_mean": 4.005,
+            "wind_direction_mean": 158.75,
+            "estimated_output_mw": null,
+            "stations_count": 2
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 42.5,
-          "wind_speed_mean": 3.875,
-          "wind_direction_mean": 157.15,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 50.5,
+          "wind_speed_mean": 4.005,
+          "wind_direction_mean": 158.75,
           "estimated_output_mw": null,
           "stations_count": 2
         },
@@ -13894,14 +13894,6 @@
         "name": "Utrecht",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 6.0,
-            "wind_speed_mean": 3.5149999999999997,
-            "wind_direction_mean": 152.85000000000002,
-            "estimated_output_mw": null,
-            "stations_count": 2
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 9.0,
             "wind_speed_mean": 4.1850000000000005,
@@ -13988,13 +13980,21 @@
             "wind_direction_mean": 164.65,
             "estimated_output_mw": null,
             "stations_count": 2
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 53.5,
+            "wind_speed_mean": 5.140000000000001,
+            "wind_direction_mean": 167.00000000000003,
+            "estimated_output_mw": null,
+            "stations_count": 2
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 64.5,
-          "wind_speed_mean": 4.815,
-          "wind_direction_mean": 164.65,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 53.5,
+          "wind_speed_mean": 5.140000000000001,
+          "wind_direction_mean": 167.00000000000003,
           "estimated_output_mw": null,
           "stations_count": 2
         },
@@ -14678,14 +14678,6 @@
         "name": "Zeeland",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 6.666666666666667,
-            "wind_speed_mean": 6.07797625,
-            "wind_direction_mean": 166.4098153848765,
-            "estimated_output_mw": null,
-            "stations_count": 8
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 12.333333333333334,
             "wind_speed_mean": 6.06947,
@@ -14768,17 +14760,25 @@
           {
             "observation_time": "2026-12-18T10:00:00Z",
             "qg_mean": 71.66666666666667,
-            "wind_speed_mean": 6.12,
-            "wind_direction_mean": 180.20131882978475,
+            "wind_speed_mean": 6.55635625,
+            "wind_direction_mean": 176.80670007393613,
+            "estimated_output_mw": null,
+            "stations_count": 8
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 71.0,
+            "wind_speed_mean": 6.72,
+            "wind_direction_mean": 181.36806980134713,
             "estimated_output_mw": null,
             "stations_count": 3
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 71.66666666666667,
-          "wind_speed_mean": 6.12,
-          "wind_direction_mean": 180.20131882978475,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 71.0,
+          "wind_speed_mean": 6.72,
+          "wind_direction_mean": 181.36806980134713,
           "estimated_output_mw": null,
           "stations_count": 3
         },
@@ -15670,14 +15670,6 @@
         "name": "Zuid-Holland",
         "history": [
           {
-            "observation_time": "2026-12-18T08:10:00Z",
-            "qg_mean": 3.5,
-            "wind_speed_mean": 5.232,
-            "wind_direction_mean": 157.0282397967306,
-            "estimated_output_mw": null,
-            "stations_count": 5
-          },
-          {
             "observation_time": "2026-12-18T08:20:00Z",
             "qg_mean": 8.25,
             "wind_speed_mean": 5.184,
@@ -15764,13 +15756,21 @@
             "wind_direction_mean": 160.99915758242503,
             "estimated_output_mw": null,
             "stations_count": 5
+          },
+          {
+            "observation_time": "2026-12-18T10:10:00Z",
+            "qg_mean": 71.0,
+            "wind_speed_mean": 5.82,
+            "wind_direction_mean": 163.70083452523022,
+            "estimated_output_mw": null,
+            "stations_count": 5
           }
         ],
         "latest": {
-          "observation_time": "2026-12-18T10:00:00Z",
-          "qg_mean": 73.25,
-          "wind_speed_mean": 5.79,
-          "wind_direction_mean": 160.99915758242503,
+          "observation_time": "2026-12-18T10:10:00Z",
+          "qg_mean": 71.0,
+          "wind_speed_mean": 5.82,
+          "wind_direction_mean": 163.70083452523022,
           "estimated_output_mw": null,
           "stations_count": 5
         },
@@ -15778,6 +15778,6 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T10:00:00Z",
+  "generated_at": "2026-12-18T10:10:00Z",
   "max_history": 12
 }
